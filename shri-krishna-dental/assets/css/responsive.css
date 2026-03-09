@@ -1,0 +1,152 @@
+/* ============================================
+   SHRI KRISHNA DENTAL CARE — Responsive
+   ============================================ */
+
+@media (max-width: 1024px) {
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .testimonials-grid { grid-template-columns: repeat(2, 1fr); }
+  .expertise-grid { grid-template-columns: repeat(2, 1fr); }
+  .features-grid { grid-template-columns: repeat(2, 1fr); }
+  h1 { font-size: 38px; }
+  .hero h1 { font-size: 42px; }
+  .doctor-card { flex-direction: column; }
+  .doctor-card .doctor-img-col { flex: none; padding: 32px 24px; }
+  .testimonials-layout { grid-template-columns: 1fr; }
+  .testimonials-right { grid-template-columns: repeat(2, 1fr); }
+  .rating-overview { flex-direction: column; gap: 32px; }
+  .footer-grid { grid-template-columns: repeat(2, 1fr); }
+  .timeline::before { left: 50px; right: 50px; }
+}
+
+@media (max-width: 768px) {
+  /* Nav */
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 66px;
+    left: 0;
+    right: 0;
+    background: var(--white);
+    padding: 20px 24px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    z-index: 999;
+    gap: 16px;
+  }
+  .nav-menu.active {
+    display: flex;
+  }
+  .burger { display: flex; }
+  .header-phone { display: none; }
+
+  /* Hero */
+  .hero { min-height: auto; padding: 60px 0 40px; }
+  .hero-grid { grid-template-columns: 1fr; }
+  .hero-images { display: none; }
+  .hero h1 { font-size: 34px; }
+  .hero-text { font-size: 15px; }
+
+  /* Grids */
+  .services-grid,
+  .testimonials-grid,
+  .expertise-grid,
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Two column layouts */
+  .two-col,
+  .two-col-40-60,
+  .two-col-60-40 {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  /* Typography */
+  h1 { font-size: 30px; }
+  h2 { font-size: 24px; }
+  .section-title { font-size: 26px; }
+  .page-hero h1 { font-size: 30px; }
+
+  /* Sections */
+  .section { padding: 56px 0; }
+  .section-header-center { margin-bottom: 36px; }
+
+  /* Stats */
+  .stat-number { font-size: 30px; }
+  .hero-stats { flex-wrap: wrap; gap: 20px; }
+
+  /* Footer */
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+
+  /* Emergency CTA */
+  .emergency-cta {
+    flex-direction: column;
+    text-align: center;
+    gap: 24px;
+  }
+  .emergency-cta .btn-group {
+    justify-content: center;
+  }
+
+  /* CTA Banner */
+  .cta-banner { padding: 50px 24px; }
+  .cta-banner h2 { font-size: 26px; }
+
+  /* Contact */
+  .contact-grid { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: 1fr; }
+
+  /* Testimonials layout */
+  .testimonials-left .rating-card { padding: 24px; }
+  .testimonials-left .rating-big { font-size: 48px; }
+  .testimonials-right { grid-template-columns: 1fr; }
+
+  /* Timeline */
+  .timeline { flex-direction: column; gap: 32px; padding: 0; }
+  .timeline::before { display: none; }
+  .timeline-step { display: flex; gap: 20px; text-align: left; }
+  .timeline-step .step-circle { margin: 0; flex-shrink: 0; }
+  .timeline-step p { margin: 0; max-width: none; }
+
+  /* FAQ filters */
+  .faq-filters { justify-content: flex-start; }
+
+  /* Doctor card */
+  .doctor-card .doctor-img-col img { width: 180px; height: 220px; }
+}
+
+@media (max-width: 480px) {
+  .btn-group { flex-direction: column; gap: 12px; }
+  .btn-group .btn-primary,
+  .btn-group .btn-outline,
+  .btn-group .btn-white,
+  .btn-group .btn-outline-white {
+    width: 100%;
+    text-align: center;
+  }
+
+  .stats-row,
+  .hero-stats { flex-direction: column; gap: 16px; text-align: center; }
+  .hero-stat::after { display: none; }
+
+  .footer-grid { grid-template-columns: 1fr; }
+  .testimonials-grid { grid-template-columns: 1fr; }
+
+  h1 { font-size: 26px; }
+  .hero h1 { font-size: 28px; }
+  .section { padding: 40px 0; }
+
+  .doctor-card .doctor-img-col img { width: 160px; height: 200px; }
+
+  .stats-bar .stats-row { gap: 24px; }
+
+  .rating-overview { padding: 24px; }
+  .rating-overview-left .big-rating { font-size: 48px; }
+
+  .google-review-cta { padding: 32px 24px; }
+
+  .contact-form-card { padding: 24px; }
+
+  .faq-search-wrap { margin: 16px auto 0; }
+}
